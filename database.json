@@ -20,6 +20,10 @@
           "phone": "1887"
      },
      {
+          "name": "Gema Galgani",
+          "phone": "1878"
+     },
+     {
           "name": "Pe Pio",
           "phone": "80"
      },
@@ -34,21 +38,5 @@
      {
           "name": "alexandre",
           "phone": 1
-     },
-     {
-          "name": "gema Galgani",
-          "phone": "1878"
-     },
-     {
-          "name": "xandao",
-          "phone": 0
-     },
-     {
-          "name": "xandao",
-          "phone": 0
-     },
-     {
-          "name": "xandao",
-          "phone": 0
      }
 ]

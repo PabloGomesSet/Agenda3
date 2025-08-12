@@ -11,4 +11,4 @@ def test_get_database_name():
     db = ConfigDataBaseFile()
     name = db._get_database_name()
 
-    assert name  == "database.json"
+    assert name  == os.path.join(os.path.dirname(__file__),"..",".." "database.json")

@@ -18,5 +18,6 @@ class DataBaseFile(GenericDataBase):
         return content
 
     def write_database(self, content: list):
+        content.sort(key= lambda key: key["name"])
         with open(self.database, "w", encoding="utf-8") as registering:
             registering.write(json.dumps(content, indent= 5))
